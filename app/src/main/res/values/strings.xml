@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Learninig Project</string>
+    <string name="post_content">Lorem ipsum dolor sit avet, consecutar</string>
+    <string name="navigation_option_main">Главное</string>
+    <string name="navigation_option_favourite">Избранное</string>
+    <string name="navigation_option_profile">Профиль</string>
+</resources>
